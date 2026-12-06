@@ -104,3 +104,8 @@ Desktop.ini
 *.swp
 *.swo
 *~
+
+# JetBrains Rider
+.idea/
+*.DotSettings.user
+*.iml
