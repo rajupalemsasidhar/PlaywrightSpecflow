@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="Allure.Reqnroll" Version="2.15.0" />
+      <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="11.0.0" />
+      <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
+      <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+      <PackageReference Include="Microsoft.Playwright" Version="1.65.2" />
+      <PackageReference Include="Microsoft.Playwright.NUnit" Version="1.65.2" />
+      <PackageReference Include="Reqnroll" Version="3.3.4" />
+      <PackageReference Include="Reqnroll.Assist.Dynamic" Version="3.3.4" />
+      <PackageReference Include="Reqnroll.NUnit" Version="3.3.4" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <None Update="appsettings.json">
+        <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+      </None>
+    </ItemGroup>
+
+    <ItemGroup>
+      <ReqnrollFeatureFile Update="tests\UI\Features\QualityAITest.feature">
+        <NormalizedLogicalName>UI/Features/QualityAITest.feature</NormalizedLogicalName>
+        <NormalizedRelativeDir>UI/Features/</NormalizedRelativeDir>
+        <CodeBehindFile>UI/Features/QualityAITest.feature.cs</CodeBehindFile>
+        <MessagesFile>obj\Debug/net10.0/UI/Features/QualityAITest.feature.ndjson</MessagesFile>
+        <MessagesResourceName>UI/Features/QualityAITest.feature.ndjson</MessagesResourceName>
+        <FeatureFileResourceName>UI/Features/QualityAITest.feature</FeatureFileResourceName>
+      </ReqnrollFeatureFile>
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="tests\API\Features\" />
+      <Folder Include="tests\API\Models\Request\" />
+      <Folder Include="tests\API\Models\Response\" />
+      <Folder Include="tests\API\Steps\" />
+    </ItemGroup>
+
+</Project>

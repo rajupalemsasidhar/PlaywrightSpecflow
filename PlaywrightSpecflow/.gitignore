@@ -1,0 +1,26 @@
+# Build files
+bin/
+obj/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.user
+
+# Test results
+TestResults/
+allure-results/
+allure-report/
+playwright-report/
+
+# Dependencies
+node_modules/
+
+# MacOS
+.DS_Store
+
+# Sensitive information
+.env
+.env.*
+appsettings.Secrets.json
