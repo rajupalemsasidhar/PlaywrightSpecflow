@@ -62,6 +62,7 @@ public class Hooks(Driver driver, IObjectContainer objectContainer, ScenarioCont
         IConfiguration configuration = new ConfigurationBuilder()
             .SetBasePath(AppContext.BaseDirectory)
             .AddJsonFile("appsettings.json", optional: false, reloadOnChange: true)
+            .AddJsonFile("appsettings.Local.json", optional: true)
             .Build();
 
         _testSettings = configuration.GetRequiredSection(TestSettings.SectionName).Get<TestSettings>() ??

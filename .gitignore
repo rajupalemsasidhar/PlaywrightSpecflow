@@ -1,0 +1,106 @@
+
+# ==========================================
+# .NET Build Outputs
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+*.nupkg
+*.snupkg
+
+# ==========================================
+# JetBrains Rider
+# ==========================================
+.idea/
+*.DotSettings.user
+*.sln.iml
+*.iml
+
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# ==========================================
+# Reqnroll / SpecFlow Generated Files
+# ==========================================
+*.feature.cs
+*.feature.ndjson
+*.feature.cs.bak
+
+# ==========================================
+# Playwright Generated Files
+# ==========================================
+.playwright/
+playwright-report/
+playwright/.cache/
+playwright/.auth/
+node_modules/
+
+# ==========================================
+# Allure Reports
+# ==========================================
+allure-results/
+allure-report/
+allure-history/
+
+# ==========================================
+# Generated Test Evidence
+# ==========================================
+screenshots/
+videos/
+traces/
+*.har
+*.trx
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# Secrets and Local Configuration
+# ==========================================
+.env
+.env.*
+!.env.example
+
+appsettings.Local.json
+appsettings.Secrets.json
+appsettings.*.Local.json
+secrets.json
+auth.json
+storageState.json
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Temporary and Backup Files
+# ==========================================
+*.bak
+*.swp
+*.swo
+*~
